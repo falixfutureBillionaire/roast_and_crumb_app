@@ -1,13 +1,12 @@
-# Roast & Crumb — Artisan Coffee & Bakery App
+# Roast & Crumb (Artisan Coffee & Bakery) App
 
-Project **Ujian Tengah Semester (UTS) Pemrograman Mobile 2** — Universitas Teknologi Bandung.
+Project **Ujian Tengah Semester (UTS) Pemrograman Mobile 2**
 
 ## Identitas Mahasiswa
-- **Nama:** Falix Iqbal Wahyudi
-- **NIM:** 24552011175
-- **Kelas:** TIF RM 24B
-- **Mata Kuliah:** Pemrograman Mobile 2 (3 SKS)
-- **Dosen Pengampu:** Andri Nugraha Ramdhon, S.Kom., M.Kom.
+Falix Iqbal Wahyudi
+24552011175
+TIF RM 24B
+
 
 ## Deskripsi Singkat
 **Roast & Crumb** adalah aplikasi katalog mobile *Single Screen* bertema **Food & Beverage (Coffee & Artisan Bakery)** menggunakan data dummy lokal yang dirancang dengan estetika *Warm Espresso & Artisan Cream*.
