@@ -49,3 +49,6 @@ app.*.map.json
 
 *.pdf
 *.docx
+
+.vscode/
+pubspec.lock
